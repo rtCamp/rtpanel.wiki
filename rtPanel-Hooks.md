@@ -720,3 +720,548 @@ Adds content at the end of body tag.
     }
     add_action( 'rtp_hook_end_body', 'custom_rtp_hook_end_body' );
 
+
+## Filters
+
+
+### rtp_header_image_width
+
+
+Modifies the width of the header image under Appearance-> Header. Default is 960.
+
+
+##### Example
+
+
+
+    
+    function custom_rtp_header_image_width( $width ) {
+    return 900;
+    }
+    add_filter( 'rtp_header_image_width', 'custom_rtp_header_image_width' );
+
+
+
+### rtp_header_image_height
+
+
+Modifies the height of the header image under Appearance-> Header. Default is 190.
+
+
+#### Example
+
+
+
+    
+    function custom_rtp_header_image_height( $height ) {
+    return 100;
+    }
+    add_filter( 'rtp_header_image_height', 'custom_rtp_header_image_height' );
+
+
+### rtp_search_placeholder
+
+
+Modify search box placeholder text in search form.
+
+#### Example
+    
+    function custom_rtp_search_placeholder() {
+        return "Search here";
+    }
+    add_filter( 'rtp_search_placeholder', 'custom_rtp_search_placeholder' );
+
+
+
+### rtp_gravatar_size
+
+
+Modify author gravatar size on comment list.
+
+#### Example
+    
+    function custom_rtp_gravatar_size() {
+        return 64;
+    }
+    add_filter( 'rtp_gravatar_size', 'custom_rtp_gravatar_size' );
+
+
+
+### rtp_mobile_nav_support
+
+
+Support for mobile navigation style. default is `return " rtp-mobile-nav";`. If don't want to show mobile navigation style then use `return "";` in following code.
+
+#### Example
+    
+    function custom_rtp_mobile_nav_support() {
+        return " rtp-mobile-nav";
+    }
+    add_filter( 'rtp_mobile_nav_support', 'custom_rtp_mobile_nav_support' );
+
+
+
+### rtp_nav_menu_depth
+
+
+Modifies the depth of the primary nav menu. Default is 4.
+
+
+#### Example
+
+
+
+    
+    function custom_rtp_nav_menu_depth( $depth ) {
+    return 2;
+    }
+    add_filter( 'rtp_nav_menu_depth', 'custom_rtp_nav_menu_depth' );
+
+
+
+### rtp_default_image_path
+
+
+Modifies the default image path. This image will be shown in case the post has no featured image or image in its content. Default is none.
+
+
+#### Example
+
+
+
+    
+    function custom_rtp_default_image_path( $image_path ) {
+    return 'http://rtcamp.com/wp-content/themes/rtpanel/img/rtpanel-logo.jpg';
+    }
+    add_filter( 'rtp_default_image_path', 'custom_rtp_default_image_path' );
+
+
+
+### rtp_image_sibling_count
+
+
+Modify images sibling count on image attachment page template, default is 10.
+
+#### Example
+    
+    function custom_rtp_image_sibling_count() {
+        return 20;
+    }
+    add_filter( 'rtp_image_sibling_count', 'custom_rtp_image_sibling_count' );
+
+
+
+### rtp_viewport
+
+
+Modify viewport setting of meta tag present in the header.
+
+#### Example
+    
+    function custom_rtp_viewport() {
+        return "width=1024";
+    }
+    add_filter( 'rtp_viewport', 'custom_rtp_viewport' );
+
+
+
+### rtp_content_wrapper_class
+
+
+Add extra class for the content wrapper.
+
+#### Example
+    
+    function custom_rtp_content_wrapper_class() {
+        return "rtp-content-wrapper rtp-section-wrapper my-custom-class";
+    }
+    add_filter( 'rtp_content_wrapper_class', 'custom_rtp_content_wrapper_class' );
+
+
+
+### rtp_author_placeholder
+
+
+Modify author placeholder text in comment form.
+
+#### Example
+    
+    function custom_rtp_author_placeholder() {
+        return "Enter Name here";
+    }
+    add_filter( 'rtp_author_placeholder', 'custom_rtp_author_placeholder' );
+
+
+
+### rtp_email_placeholder
+
+
+Modify email placeholder text in comment form.
+
+#### Example
+    
+    function custom_rtp_email_placeholder() {
+        return "Enter Email Here";
+    }
+    add_filter( 'rtp_email_placeholder', 'custom_rtp_email_placeholder' );
+
+
+
+### rtp_url_placeholder
+
+Modify website placeholder text in comment form.
+
+#### Example
+    
+    function custom_rtp_url_placeholder() {
+        return "Enter Website URL";
+    }
+    add_filter( 'rtp_url_placeholder', 'custom_rtp_url_placeholder' );
+
+
+
+### rtp_comment_placeholder
+
+Modify the comment textarea placeholder text.
+
+##### Example
+    
+    function custom_rtp_comment_placeholder() {
+        return "Comment here...";
+    }
+    add_filter( 'rtp_comment_placeholder', 'custom_rtp_comment_placeholder' );
+
+
+
+### rtp_set_sidebar_grid_class
+
+Add or modify class for sidebar container.
+
+#### Example
+    
+    function custom_rtp_set_sidebar_grid_class() {
+        return "large-4 columns custom-sidebar-grid-class";
+    }
+    add_filter( 'rtp_set_sidebar_grid_class', 'custom_rtp_set_sidebar_grid_class' );
+
+
+
+### rtp_set_content_grid_class
+
+Add or modify class for content area.
+
+#### Example
+    
+    function custom_rtp_set_content_grid_class() {
+        return "large-8 columns custom-content-class";
+    }
+    add_filter( 'rtp_set_content_grid_class', 'custom_rtp_set_content_grid_class' );
+
+
+
+### rtp_set_full_width_grid_class
+
+Add or modify full width template grid class.
+
+#### Example
+    
+    function custom_rtp_set_full_width_grid_class() {
+        return "large-12 columns rtp-full-width-grid custom-full-width-grid-class";
+    }
+    add_filter( 'rtp_set_full_width_grid_class', 'custom_rtp_set_full_width_grid_class' );
+
+
+
+### rtp_set_footer_widget_grid_class
+
+Add or modify footer widgets class.
+
+#### Example
+    
+    function custom_rtp_set_footer_widget_grid_class() {
+        return "large-3 small-6 columns custom-footer-widget-class";
+    }
+    add_filter( 'rtp_set_footer_widget_grid_class', 'custom_rtp_set_footer_widget_grid_class' );
+
+
+
+### plugin_support
+
+
+### bbPress Plugin
+
+
+Use following filter to remove bbPress plugin support
+
+
+### Example
+
+
+```php
+function custom_rtp_show_bbpress_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_bbpress_support', 'custom_rtp_show_bbpress_support' );
+```
+=========================
+
+
+### BuddyPress Plugin
+
+
+Use following filter to remove BuddyPress plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_buddypress_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_buddypress_support', 'custom_rtp_show_buddypress_support' );
+```
+=========================
+
+
+### Contact Form 7 Plugin
+
+
+Use following filter to remove Contact Form 7 plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_cf7_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_cf7_support', 'custom_rtp_show_cf7_support' );
+```
+=========================
+
+
+### Ninja Forms Plugin
+
+
+Use following filter to remove Ninja Forms plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_ninjaform_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_ninjaform_support', 'custom_rtp_show_ninjaform_support' );
+```
+=========================
+
+
+### JetPack Plugin
+
+
+Use following filter to remove JetPack plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_jetpack_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_jetpack_support', 'custom_rtp_show_jetpack_support' );
+```
+=========================
+
+
+### Regenerate Thumbnails Plugin
+
+
+Use following filter to remove Regenerate Thumbnails plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_regenerate_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_regenerate_support', 'custom_rtp_show_regenerate_support' );
+```
+=========================
+
+
+### rtMedia Plugin
+
+
+Use following filter to remove rtMedia plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_rtmedia_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_rtmedia_support', 'custom_rtp_show_rtmedia_support' );
+```
+=========================
+
+
+### rtPanel Hooks Editor Plugin
+
+
+Use following filter to remove rtPanel Hooks Editor plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_rtpanelhooks_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_rtpanelhooks_support', 'custom_rtp_show_rtpanelhooks_support' );
+```
+=========================
+
+
+### rtSocial Plugin
+
+
+Use following filter to remove rtSocial plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_rtsocial_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_rtsocial_support', 'custom_rtp_show_rtsocial_support' );
+```
+=========================
+
+
+### rtWidgets Plugin
+
+
+Use following filter to remove rtWidgets plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_rtwidgets_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_rtwidgets_support', 'custom_rtp_show_rtwidgets_support' );
+```
+=========================
+
+
+### Subscribe To Comments Reloaded Plugin
+
+
+Use following filter to remove Subscribe To Comments Reloaded plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_subscribecomments_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_subscribecomments_support', 'custom_rtp_show_subscribecomments_support' );
+```
+=========================
+
+
+### WooCommerce Plugin
+
+
+Use following filter to remove WooCommerce plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_woocommerce_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_woocommerce_support', 'custom_rtp_show_woocommerce_support' );
+```
+=========================
+
+
+### WordPress SEO by Yoast Plugin
+
+
+Use following filter to remove WordPress SEO by Yoast plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_wordpressseo_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_wordpressseo_support', 'custom_rtp_show_wordpressseo_support' );
+```
+=========================
+
+
+### Yet Another Related Posts Plugin (YARPP) Plugin
+
+
+Use following filter to remove Yet Another Related Posts Plugin (YARPP) plugin support
+
+
+### Example
+
+
+
+```php
+function custom_rtp_show_yarpp_support(){
+	return false;
+}
+
+add_filter( 'rtp_show_yarpp_support', 'custom_rtp_show_yarpp_support' );
+```
+
