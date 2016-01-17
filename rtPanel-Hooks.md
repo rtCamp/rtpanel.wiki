@@ -836,6 +836,27 @@ Modifies the default image path. This image will be shown in case the post has n
     add_filter( 'rtp_default_image_path', 'custom_rtp_default_image_path' );
 
 
+### rtp_readmore
+
+
+Modifies read more text. By default rtPanel uses this hook to surround the read more text with curly brackets. Default value is the Read More Text Theme Option.
+
+
+#### Example
+
+
+
+    
+    function custom_rtp_readmore( $readmore_text ) {
+    return '('.$readmore_text.')';
+    }
+    add_filter( 'rtp_readmore', 'custom_rtp_readmore' );
+    
+    function remove_parent_filters() {
+    remove_filter( 'rtp_readmore','rtp_readmore_braces' );
+    }
+    add_action(  'init', 'remove_parent_filters'  );
+
 
 ### rtp_image_sibling_count
 
@@ -1264,4 +1285,3 @@ function custom_rtp_show_yarpp_support(){
 
 add_filter( 'rtp_show_yarpp_support', 'custom_rtp_show_yarpp_support' );
 ```
-
