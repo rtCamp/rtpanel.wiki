@@ -1,6 +1,3 @@
-### CSS Checklist for Developers
-
-
 Before you actually start with styling, just analyse the common elements in your theme and prepare your selectors that ways. It will eventually reduce the redundancy in css.
 So plan before you write any of the css code.
 
