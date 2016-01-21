@@ -30,7 +30,7 @@ rtPanel:
     - [[Create Custom Post Type with rtPanel Child Theme|Create-Custom-Post-Type-with-rtPanel-Child-Theme]]
     - [[rtPanel Theme Options ‘General’|rtPanel-Theme-Options-'General']]
     - [[Using rtp_generate_thumbs() function in child theme|Using-rtp_generate_thumbs()-function-in-child-theme]]
-    - [[WordPress Debugger “WP_DEBUG”|WordPress-Debugger-'WP_DEBUG']]
+    - [[WordPress Debugger 'WP_DEBUG'|WordPress-Debugger-'WP_DEBUG']]
     - [[Adding Social Sharing Button to Website: Using Text Widget|Adding-Social-Sharing-Button-to-Website:-Using-Text-Widget]]
     - [[Clickable header in rtPanel child theme|Clickable-header-in-rtPanel-child-theme]]
     - [[CSS Checklist for developers|CSS-Checklist-for-developers]]
