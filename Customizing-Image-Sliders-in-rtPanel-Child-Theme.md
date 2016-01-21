@@ -1,9 +1,3 @@
----
-excerpt: The image slider enhances the beauty of the website. The image slider can
-  be used to showcase the product or to display the portfolio or featured blog posts.
- 
----
-
 The image slider enhances the beauty of the website. The image slider can be used to showcase the product or to display the portfolio or featured blog posts.
 
 [post](https://rtcamp.com/blog/implementing-rtpslider-child-theme/) 
