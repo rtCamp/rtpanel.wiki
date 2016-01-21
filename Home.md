@@ -118,8 +118,7 @@ Welcome to the rtPanel wiki!
   * [rtPanel Developer Program:Test Project](https://github.com/rtCamp/rtpanel/wiki/rtPanel-Developer-Program:Test-Project)
 
 	
-  * [Removing the default rtPanel Hooks](http://docs.rtcamp.com/rtpanel/developer/removing-default-rtpanel-hooks/)
+  * [Removing the default rtPanel Hooks](https://github.com/rtCamp/rtpanel/wiki/Removing-the-default-rtPanel-Hooks)
 
 	
   * [Browser Specific Styling](https://github.com/rtCamp/rtpanel/wiki/Browser-Specific-Styling)
-
